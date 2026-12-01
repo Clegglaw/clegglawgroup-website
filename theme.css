@@ -1,0 +1,200 @@
+/* Warm & personal theme. Loaded after each page's own styles; changes look only, not content. */
+:root{--ink:#1d2b3a;--ink2:#4a5563;--paper:#faf7f2;--warm:#f2ebdf;--white:#fff;--gold:#a8834a;--gold-t:#8a6a37;--gold-l:#c9a96a;--line:#e7dfd2;--r:16px;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.7}
+h1,h2,h3,.q summary,.related a,.portrait,.photo,.num{font-family:var(--serif)}
+h1,h2{letter-spacing:-.01em}
+
+/* Header: light, quiet */
+header{background:rgba(250,247,242,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);color:var(--ink)}
+nav a{color:var(--ink2);font-weight:500}
+nav a:hover,nav a[aria-current]{color:var(--gold-t)}
+.menu-btn{border-color:var(--line);border-radius:10px}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{background:var(--ink)}
+.menu-btn:focus-visible{outline-color:var(--gold-t)}
+@media(max-width:760px){
+header.open nav{background:var(--paper);border-top:1px solid var(--line);box-shadow:0 16px 32px rgba(29,43,58,.10)}
+header.open nav a{border-bottom-color:var(--line);color:var(--ink)}
+header.open .menu-btn span{background:transparent}}
+
+/* Page tops: light instead of dark bands */
+.hero{background:var(--paper);color:var(--ink);border-top:0}
+.hero h1{color:var(--ink)}
+.hero p{color:var(--ink2)}
+.hero .eyebrow,.hero .label{color:var(--gold-t)}
+.back{color:var(--ink2)}.back:hover{color:var(--gold-t)}
+.byline{color:var(--ink2)}
+.motif{opacity:.22}
+
+/* Buttons: soft navy pills */
+.btn,.cta a,.cgrid a.btn{background:var(--ink);color:#fff;border-radius:999px;padding:15px 30px;font-weight:500;letter-spacing:.2px;text-decoration:none;transition:background .2s}
+.btn:hover,.cta a:hover{background:var(--gold-t)}
+
+/* Labels */
+.label{color:var(--gold-t);letter-spacing:2.5px;font-size:12.5px;font-weight:600}
+
+/* Sections breathe more */
+section{padding:112px 0}
+@media(max-width:760px){section{padding:72px 0}}
+
+/* Service cards: rounded, soft */
+.grid{background:none;border:0;gap:24px}
+.card{border:1px solid var(--line);border-radius:var(--r);box-shadow:0 1px 2px rgba(29,43,58,.04),0 10px 30px rgba(29,43,58,.05)}
+.num{color:var(--gold-t)}
+
+/* Process steps */
+.steps li::before{border-radius:50%;border-color:var(--gold);color:var(--gold-t);background:var(--white)}
+
+/* About & people */
+.about{background:var(--white)}
+.person{border-top-color:var(--gold)}
+.person .role{color:var(--gold-t)}
+.offices{border-radius:var(--r)}
+
+/* Contact: warm card instead of dark band */
+.contact{background:var(--warm);color:var(--ink)}
+.contact .lead{color:var(--ink2)}
+.contact .lead a{color:var(--gold-t)}
+.cgrid h3{color:var(--gold-t)}
+.cgrid p,.cgrid a{color:var(--ink)}
+.cgrid a.btn{color:#fff}
+.contact .ph{background:#fff4d6;color:var(--ink);border-bottom-color:#c9a24a}
+
+/* FAQ */
+.faq{border-top:0}
+.q{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.q summary{padding-left:24px}
+.cta{background:var(--warm);color:var(--ink);border-radius:var(--r)}
+.cta h2{color:var(--ink)}
+.cta p{color:var(--ink2)}
+
+/* Insights */
+.tabs a{color:var(--ink);border-color:var(--line);border-radius:999px;background:var(--white)}
+.tabs a:hover{border-color:var(--gold);color:var(--gold-t)}
+.list{background:none;border:0;gap:16px}
+.item{border:1px solid var(--line);border-radius:var(--r)}
+.empty{border-radius:var(--r)}
+
+/* Articles */
+.post{background:var(--white)}
+.post table{border-radius:12px;overflow:hidden}
+.cta p{color:var(--ink2)}
+.related{border-top-color:var(--gold)}
+
+/* Legal pages */
+main h1{color:var(--ink)}
+
+/* Footer stays dark: a calm anchor */
+footer{background:var(--ink);color:#aab4bf}
+footer a{color:var(--gold-l)}
+
+/* Home: portrait hero + meet section */
+.hgrid{grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr)}
+.hero-portrait{margin:0;justify-self:end;width:100%;max-width:380px}
+.hero-portrait .photo{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,#24364a,#1d2b3a);display:flex;align-items:center;justify-content:center;color:var(--gold-l);font-size:84px;letter-spacing:3px;box-shadow:0 24px 60px rgba(29,43,58,.18);overflow:hidden}
+.hero-portrait .photo img{width:100%;height:100%;object-fit:cover}
+.hero-portrait figcaption{margin-top:16px;font-family:var(--serif);font-size:19px;color:var(--ink)}
+.hero-portrait figcaption span{display:block;font-family:var(--sans);font-size:14px;color:var(--ink2);margin-top:2px}
+.meet{background:var(--white);border-bottom:0}
+.meet .wrap{grid-template-columns:minmax(0,1fr)}
+.meet .portrait{display:none}
+@media(max-width:900px){.hgrid{grid-template-columns:1fr}.hero-portrait{display:block;justify-self:start;max-width:260px;margin-top:8px}.hero-portrait .photo{font-size:56px}}
+/* Tighten the gap where a light page top meets a light section */
+.hero + section:not(.meet){padding-top:24px}
+.cgrid a.btn{padding:13px 22px}
+.btn{line-height:1.35;text-align:center}
+/* Larger logo on wider screens */
+@media(min-width:761px){
+header .wrap{height:124px}
+header .wrap > a img,header .brand img{height:94px!important}
+}
+@media(max-width:760px){header .wrap > a img,header .brand img{height:56px!important}}
+.hero-portrait figcaption span{line-height:1.5}
+
+/* ===== Darker professional palette (overrides the warm theme above) ===== */
+:root{--paper:#ece8e1;--warm:#e4ded3;--line:#d8d0c3;--deep:#0f171f;--navy:#1b2733;--navy2:#16212d;--card-d:#213142;--edge-d:#2f4256;--txt-d:#c9d2db;--head-d:#ffffff}
+body{background:var(--paper)}
+
+/* Header: dark */
+header{background:rgba(15,23,31,.97);border-bottom:1px solid #26364a}
+nav a{color:#cfd7df}
+nav a:hover,nav a[aria-current]{color:var(--gold-l)}
+.menu-btn{border-color:#3a4b5c}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{background:#fff}
+.menu-btn:focus-visible{outline-color:var(--gold-l)}
+@media(max-width:760px){
+header.open nav{background:var(--deep);border-top-color:#26364a;box-shadow:0 16px 32px rgba(0,0,0,.35)}
+header.open nav a{color:#e9edf1;border-bottom-color:#26364a}
+header.open .menu-btn span{background:transparent}}
+
+/* Page tops: deep navy */
+.hero{background:var(--navy);color:#fff}
+.hero h1{color:var(--head-d)}
+.hero p{color:var(--txt-d)}
+.hero .eyebrow,.hero .label{color:var(--gold-l)}
+.back,.byline{color:var(--txt-d)}
+.back:hover{color:var(--gold-l)}
+.motif{opacity:.28}
+
+/* Buttons: gold on dark, navy on light */
+.btn,.cgrid a.btn{background:var(--gold-t);color:#fff}
+.btn:hover,.cgrid a.btn:hover{background:#74592d}
+
+/* Portrait */
+.hero-portrait .photo{background:linear-gradient(160deg,#2a3d52,#121b25);border:1px solid var(--edge-d);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-portrait figcaption{color:#fff}
+.hero-portrait figcaption span{color:var(--txt-d)}
+
+/* Dark sections: services, about, contact */
+#practice{background:var(--navy2)}
+.about{background:var(--navy)}
+.contact{background:var(--navy2);color:#fff}
+#practice h2,#practice h3,.about h2,.about h3,.contact h2{color:var(--head-d)}
+#practice .lead,#practice p,.about .lead,.about p,.contact .lead{color:var(--txt-d)}
+#practice .label,.about .label,.contact .label{color:var(--gold-l)}
+.card{background:var(--card-d);border-color:var(--edge-d);box-shadow:none}
+.num{color:var(--gold-l)}
+#practice .card a{color:var(--gold-l)!important}
+.person{border-top-color:var(--gold)}
+.person .role{color:var(--gold-l)}
+.offices{border-color:var(--edge-d)}
+.contact .lead a{color:var(--gold-l)}
+.cgrid h3{color:var(--gold-l)}
+.cgrid p,.cgrid a{color:#e6ebf0}
+.cgrid span{color:#aab6c2!important}
+.contact .ph{background:#3b4a5a;color:#fff;border-bottom-color:var(--gold-l)}
+
+/* Light reading sections: muted stone, not bright */
+.meet{background:var(--paper)}
+#process{background:var(--warm)}
+.steps li::before{background:var(--paper)}
+.q,.item,.empty{background:#f6f3ee}
+.post{background:#f6f3ee}
+.post table th{background:var(--warm)}
+
+/* Call-to-action boxes: dark */
+.cta{background:var(--navy);color:#fff}
+.cta h2{color:#fff}
+.cta p,.post .cta p{color:var(--txt-d)}
+.cta a{background:var(--gold-t)}
+.cta a:hover{background:#74592d}
+
+/* Footer: darkest */
+footer{background:var(--deep);color:#9aa6b2}
+/* "Book a call" menu button */
+nav a.nav-cta{border:1px solid var(--gold-l);color:var(--gold-l);padding:9px 18px;border-radius:999px;margin-left:24px}
+nav a.nav-cta:hover,nav a.nav-cta[aria-current]{background:var(--gold-t);border-color:var(--gold-t);color:#fff}
+@media(max-width:760px){header.open nav a.nav-cta{margin-top:12px;text-align:center;padding:12px 0;border:1px solid var(--gold-l);border-radius:999px}}
+/* Slightly smaller portrait */
+.hero-portrait{max-width:300px}
+.hero-portrait .photo{font-size:68px}
+@media(max-width:900px){.hero-portrait{max-width:170px}.hero-portrait .photo{font-size:44px;border-radius:18px}.hero-portrait figcaption{font-size:16px}.hero-portrait figcaption span{font-size:13px}}
+/* Robert's photo in the portrait frame */
+.hero-portrait .photo img{width:100%;height:100%;object-fit:cover;object-position:52% 35%;display:block}
+/* Squarer, slightly smaller frame so the photo needs less enlarging */
+.hero-portrait{max-width:260px}
+.hero-portrait .photo{aspect-ratio:1/1}
+.hero-portrait .photo img{object-position:55% 30%}
+.hero-portrait{max-width:285px}@media(max-width:900px){.hero-portrait{max-width:200px}}
+.hero-portrait{max-width:none;width:max-content}.hero-portrait .photo{width:285px}.hero-portrait figcaption span{white-space:nowrap}@media(max-width:900px){.hero-portrait{max-width:100%}.hero-portrait .photo{width:200px}.hero-portrait figcaption span{white-space:normal}}

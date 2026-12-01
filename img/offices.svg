@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" role="img" aria-label="Illustration linking the firm's offices in Victoria, British Columbia and Seattle, Washington">
+<rect width="440" height="260" fill="#f7f4ee"/>
+<g fill="none" stroke="#a8834a" stroke-linecap="round" opacity=".35" stroke-width="1.2">
+<path d="M20 70 q20 -8 40 0 t40 0 t40 0"/><path d="M60 110 q20 -8 40 0 t40 0 t40 0"/><path d="M30 160 q20 -8 40 0 t40 0 t40 0"/>
+<path d="M250 200 q20 -8 40 0 t40 0 t40 0"/><path d="M280 230 q20 -8 40 0 t40 0"/><path d="M230 40 q20 -8 40 0 t40 0 t40 0 t40 0"/>
+</g>
+<path d="M120 92 C190 70 260 120 318 168" fill="none" stroke="#1d2b3a" stroke-width="1.6" stroke-dasharray="6 7"/>
+<g transform="translate(120 92)"><path d="M0 0c-12-14-18-22-18-31a18 18 0 0 1 36 0c0 9-6 17-18 31z" fill="#1d2b3a"/><circle cy="-31" r="6.5" fill="#c9a96a"/></g>
+<g transform="translate(318 168)"><path d="M0 0c-12-14-18-22-18-31a18 18 0 0 1 36 0c0 9-6 17-18 31z" fill="#1d2b3a"/><circle cy="-31" r="6.5" fill="#c9a96a"/></g>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1d2b3a">
+<text x="120" y="120" text-anchor="middle" font-size="19">Victoria</text>
+<text x="120" y="140" text-anchor="middle" font-size="11" letter-spacing="2" fill="#8a6a37">BRITISH COLUMBIA</text>
+<text x="318" y="196" text-anchor="middle" font-size="19">Seattle</text>
+<text x="318" y="216" text-anchor="middle" font-size="11" letter-spacing="2" fill="#8a6a37">WASHINGTON</text>
+</g>
+</svg>

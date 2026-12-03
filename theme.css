@@ -103,7 +103,7 @@ footer a{color:var(--gold-l)}
 /* Tighten the gap where a light page top meets a light section */
 .hero + section:not(.meet){padding-top:24px}
 .cgrid a.btn{padding:13px 22px}
-.btn{line-height:1.35;text-align:center}
+.btn{line-height:1.35;text-align:center;display:inline-block}
 /* Larger logo on wider screens */
 @media(min-width:761px){
 header .wrap{height:124px}

@@ -10,4 +10,4 @@ A static website: plain HTML pages, no build step.
 - `blog-*.html`: one page per article
 - `img/`: illustrations and icons
 
-To add an article, add its page and an entry in `posts.json` under `articles`.
+To add an article, add its page and an entry in `posts.json` under `articles`. Also add a matching card inside `#article-list` in `insights.html`, so the article is linked in the page's HTML (search engines may not run the script that reads `posts.json`), and add the page to `sitemap.xml`.

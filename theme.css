@@ -198,3 +198,12 @@ nav a.nav-cta:hover,nav a.nav-cta[aria-current]{background:var(--gold-t);border-
 .hero-portrait .photo img{object-position:55% 30%}
 .hero-portrait{max-width:285px}@media(max-width:900px){.hero-portrait{max-width:200px}}
 .hero-portrait{max-width:none;width:max-content}.hero-portrait .photo{width:285px}.hero-portrait figcaption span{white-space:nowrap}@media(max-width:900px){.hero-portrait{max-width:100%}.hero-portrait .photo{width:200px}.hero-portrait figcaption span{white-space:normal}}
+
+/* intrinsic-size images keep their aspect ratio */
+.motif{height:auto}
+/* service-page questions and in-article service links */
+.svc h3{font-size:21px;margin:26px 0 8px}
+.svc h3+p{margin-top:0}
+.svc-link{border-left:3px solid var(--gold-l,#c9a96a);padding:10px 0 10px 16px;margin:28px 0}
+.foot-svc{margin-bottom:10px}
+.svc-link a{color:#8a6a37;font-weight:600}

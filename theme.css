@@ -215,3 +215,7 @@ nav a.nav-cta:hover,nav a.nav-cta[aria-current]{background:var(--gold-t);border-
 .intro-fig .intro-video{width:220px}
 .intro-fig figcaption{font-size:14px;color:var(--ink2,#55606b);margin-top:10px;max-width:260px}
 @media(max-width:760px){.meet .wrap:has(.intro-video){grid-template-columns:1fr;gap:24px}.intro-video{width:200px}.intro-fig .intro-video{width:200px}}
+/* Keep the menu on one line at tablet widths (Podcast added to menu) */
+nav a.nav-cta{white-space:nowrap}
+@media(min-width:761px) and (max-width:1100px){header nav#site-nav a{margin-left:16px;font-size:14px}header nav#site-nav a.nav-cta{margin-left:12px;padding:8px 14px}}
+@media(min-width:761px) and (max-width:900px){header nav#site-nav a{margin-left:12px;font-size:13.5px}header .wrap > a img,header .brand img{height:60px!important}}
